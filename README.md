@@ -45,6 +45,8 @@ The project is delivered as eight independently demoable milestones. Current sta
 7. Governance controls, audit evidence, and reports
 8. Demo polish, tests, documentation, and future integration seams
 
+
+
 ## Delivery Status and Optional Phase 2
 
 > **Decision point for stakeholders:** The initial eight-milestone demo prototype is complete and runnable. Phase 2 is an optional decision to evolve the prototype into a broader enterprise-ready capability; it is not represented as complete in the current demo.
@@ -94,4 +96,4 @@ This is the recommended deployment shape for the current application because Fir
 
 This is an **optional, demo-only deployment choice**. It can be done under a personal Firebase/Google Cloud login if company credentials are not available, provided that only the fictional seeded data is deployed and no company data, credentials, policies, or customer information are introduced. Cloud Run usage requires a Cloud Billing account/Blaze plan association even where free usage quotas may apply; set a low maximum-instance limit and review billing before deploying.
 
-The current SQLite file is appropriate for a short demonstration but is not durable Cloud Run database storage: instance restarts or scale events can reset changes. For Phase 2, replace it with a managed persistence option such as Cloud SQL for PostgreSQL. Firebase Hosting + Cloud Run therefore offers a practical path to share the current demo, while the local setup remains the simplest no-cost, no-cloud-dependency demonstration mode.
+
